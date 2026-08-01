@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SiVPN Cepat</string>
+    <string name="engine_subtitle">SOCKS5 Mesin Native</string>
+    <string name="status_connected_tap">Terhubung (Ketuk untuk statistik)</string>
+    <string name="status_connecting">Menghubungkan...</string>
+    <string name="status_disconnecting">Memutuskan...</string>
+    <string name="status_error">Koneksi Error</string>
+    <string name="status_not_connected">Tidak Terhubung</string>
+    <string name="title_settings">Pengaturan</string>
+    <string name="section_theme_settings">Pengaturan Tema</string>
+    <string name="section_language_settings">Pengaturan Bahasa</string>
+    <string name="theme_system">Sistem (Otomatis)</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="lang_system">Sistem (Otomatis)</string>
+    <string name="lang_en">Inggris (English)</string>
+    <string name="lang_id">Bahasa Indonesia</string>
+</resources>

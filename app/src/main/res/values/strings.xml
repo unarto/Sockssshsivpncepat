@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">SiVPN Cepat</string>
+	<string name="socks_addr">Socks Address</string>
+	<string name="socks_udp_addr">Socks UDP Address</string>
+	<string name="socks_port">Socks Port</string>
+	<string name="socks_user">Socks Username</string>
+	<string name="socks_pass">Socks Password</string>
+	<string name="dns_ipv4">DNS IPv4</string>
+	<string name="dns_ipv6">DNS IPv6</string>
+	<string name="udp_in_tcp">UDP relay over TCP</string>
+	<string name="remote_dns">Remote DNS</string>
+	<string name="ipv4">IPv4</string>
+	<string name="ipv6">IPv6</string>
+	<string name="global">Global</string>
+	<string name="apps">Apps</string>
+	<string name="save">Save</string>
+	<string name="control_enable">Enable</string>
+	<string name="control_disable">Disable</string>
+	<string name="search">Search</string>
+	<string name="profile_prev">◀</string>
+	<string name="profile_next">▶</string>
+	<string name="profile_rename">Rename</string>
+	<string name="profile_add">Add</string>
+	<string name="profile_delete">Delete</string>
+	<string name="profile_name">Profile name</string>
+	<string name="profile_limit">Profile limit reached (13)</string>
+	<string name="profile_last">Cannot delete the last profile</string>
+	<string name="profile_delete_confirm">Delete profile “%s”?</string>
+
+    <!-- App / Navigation / Status -->
+    <string name="engine_subtitle">Hev-Socks5 Engine Foundation</string>
+    <string name="cd_split_tunneling">Split Tunneling</string>
+    <string name="cd_logs">Logs</string>
+    <string name="cd_settings">Settings</string>
+    <string name="status_connected_tap">Connected, tap to check connection</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="status_disconnecting">Disconnecting...</string>
+    <string name="status_error">Connection failed</string>
+    <string name="status_not_connected">Not connected</string>
+    <string name="duration_format">Duration: %s</string>
+    <string name="cd_stop_vpn">Stop VPN</string>
+    <string name="cd_start_vpn">Start VPN</string>
+    <string name="cd_upload">Upload</string>
+    <string name="cd_download">Download</string>
+    <string name="label_upload">Upload</string>
+    <string name="label_download">Download</string>
+
+    <!-- HevSocks Config -->
+    <string name="hev_config_title">HevSocks Config</string>
+    <string name="hev_config_subtitle">Pengaturan dari hev-socks5-tunnel</string>
+    <string name="btn_native_params">Sesuai Parameter Native</string>
+    <string name="btn_reset_default">Reset Default</string>
+    <string name="mode_basic">Basic Mode</string>
+    <string name="mode_advanced">Advanced Mode</string>
+    <string name="section_dns">DNS</string>
+    <string name="label_dns_address">DNS Address</string>
+    <string name="label_dns_port">DNS Port</string>
+    <string name="label_fallback_dns">Fallback DNS</string>
+    <string name="section_socks5">SOCKS5 SETTINGS</string>
+    <string name="label_socks5_host">Socks5 Host</string>
+    <string name="label_socks5_port">Socks5 Port</string>
+    <string name="title_udp_relay_mode">UDP Relay Mode</string>
+    <string name="label_udpgw_address">UDPGW Address (IP:Port)</string>
+    <string name="label_pipeline">Pipeline</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="section_tunnel_config">TUNNEL CONFIGURATION</string>
+    <string name="label_mtu">MTU (1200-9000)</string>
+    <string name="title_multi_queue">Multi-Queue</string>
+    <string name="desc_multi_queue">Diaktifkan untuk membagi beban kerja ke banyak core CPU.</string>
+    <string name="label_ipv4_address">IPv4 Address</string>
+    <string name="label_ipv6_address">IPv6 Address</string>
+    <string name="label_socks_mark">Mark (Advanced)</string>
+    <string name="section_performance">PERFORMANCE</string>
+    <string name="label_connect_timeout">Connect Timeout (>=1000 ms)</string>
+    <string name="label_tcp_timeout">TCP Timeout (>=10000 ms)</string>
+    <string name="label_udp_timeout">UDP Timeout (>=1000 ms)</string>
+    <string name="label_task_stack_size">Task Stack Size</string>
+    <string name="label_tcp_buffer">TCP Buffer (>=4096)</string>
+    <string name="label_udp_recv_buffer">UDP Recv Buffer (>=4096)</string>
+    <string name="label_udp_copy_bufs">UDP Copy Bufs</string>
+    <string name="label_max_session_count">Max Session Count</string>
+    <string name="section_logging">LOGGING</string>
+    <string name="label_log_level">Log Level (trace, debug, info, warn, error)</string>
+
+    <!-- Settings Screen -->
+    <string name="title_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="section_app_preferences">APP PREFERENCES</string>
+    <string name="label_auto_refresh_ip">Auto Refresh Public IP</string>
+    <string name="label_global_proxy">Global Proxy Routing</string>
+    <string name="desc_global_proxy">Jika dinonaktifkan, akan menggunakan mode Per-App</string>
+    <string name="section_vpn_interface">VPN INTERFACE SETTINGS</string>
+    <string name="label_prefix">Prefix</string>
+    <string name="section_dns_settings">DNS SETTINGS</string>
+    <string name="label_primary_dns_v4">Primary DNS (IPv4)</string>
+    <string name="label_secondary_dns_v6">Secondary DNS (IPv6)</string>
+    <string name="label_mapped_dns_remote">Mapped DNS (Remote)</string>
+    <string name="label_map_dns_network">MapDNS Network</string>
+    <string name="label_map_dns_netmask">MapDNS Netmask</string>
+    <string name="label_map_dns_cache">MapDNS Cache</string>
+    <string name="label_tunnel_icmp">Tunnel ICMP</string>
+    <string name="section_system_engine">SYSTEM &amp; ENGINE</string>
+    <string name="label_task_stack_size_bytes">Task Stack Size (Bytes)</string>
+
+    <!-- App Picker Screen -->
+    <string name="title_app_picker">Daftar Aplikasi Split-Tunneling</string>
+    <string name="subtitle_apps_selected">%1$d dari %2$d aplikasi dipilih</string>
+    <string name="placeholder_search_apps">Cari nama/package...</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_back_indonesian">Kembali</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_more">More</string>
+    <string name="menu_select_all">Pilih Semua (%d)</string>
+    <string name="menu_deselect_all">Hapus Semua Pilihan</string>
+    <string name="banner_global_title">Routing Global Aktif</string>
+    <string name="banner_global_desc">VPN saat ini mengalirkan SEMUA lalu lintas global. Matikan \'Global Proxy\' di Settings agar aplikasi terpilih di bawah ini yang melewati VPN.</string>
+    <string name="banner_per_app_title">Mode Per-App Split-Tunneling</string>
+    <string name="banner_per_app_desc">Hanya aplikasi yang dicentang di bawah yang akan menggunakan koneksi VPN.</string>
+    <string name="filter_all_count">Semua (%d)</string>
+    <string name="filter_user">User</string>
+    <string name="filter_system">Sistem</string>
+    <string name="filter_selected_count">Dipilih (%d)</string>
+    <string name="msg_loading_apps">Memuat daftar aplikasi terinstall...</string>
+    <string name="msg_no_apps_found">Aplikasi tidak ditemukan</string>
+    <string name="msg_no_apps">Tidak ada aplikasi</string>
+    <string name="tag_sys">SYS</string>
+
+    <!-- Log Screen -->
+    <string name="title_system_logs">System Logs</string>
+    <string name="cd_clear_logs">Clear Logs</string>
+
+    <!-- Statistics Screen -->
+    <string name="title_traffic_stats">Traffic Statistics</string>
+    <string name="label_total_uploaded">Total Uploaded</string>
+    <string name="label_total_downloaded">Total Downloaded</string>
+
+    <!-- Notification Helper -->
+    <string name="notif_channel_name">SiVPN Cepat Service</string>
+    <string name="notif_vpn_running">VPN Service Running</string>
+</resources>

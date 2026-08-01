@@ -1,0 +1,34 @@
+name: Pasang Submodule Libssh2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inject-libssh2:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ambil Source Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set Identity Bot
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Eksekusi Pasang Submodule Libssh2
+        run: |
+          git rm -rf libssh2 || true
+          rm -rf .git/modules/libssh2 || true
+          git config -f .gitmodules --remove-section submodule.libssh2 || true
+          
+          git submodule add https://github.com/libssh2/libssh2.git libssh2
+          
+          git add .
+          git commit -m "🤖 Bot: Pasang submodule libssh2 dengan nama yang benar" || true
+          git push origin main

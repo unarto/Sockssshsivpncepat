@@ -1,0 +1,34 @@
+name: Pasang Submodule BadVPN
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  inject-badvpn:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ambil Source Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set Identity Bot
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Eksekusi Pasang Submodule BadVPN
+        run: |
+          git rm -rf badvpn || true
+          rm -rf .git/modules/badvpn || true
+          git config -f .gitmodules --remove-section submodule.badvpn || true
+          
+          git submodule add https://github.com/XTLS/badvpn badvpn
+          
+          git add .
+          git commit -m "🤖 Bot: Pasang submodule badvpn dengan nama yang benar" || true
+          git push origin main

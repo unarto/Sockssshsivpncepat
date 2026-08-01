@@ -1,11 +1,77 @@
-<div align="center">
+[English](https://github.com/heiher/sockstun/blob/main/README.md ) |  [Русский](https://github.com/heiher/sockstun/blob/main/README_RU.md)
+# SocksTun
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+[![status](https://github.com/heiher/sockstun/actions/workflows/build.yaml/badge.svg?branch=main&event=push)](https://github.com/heiher/sockstun)
 
-  <h1>Built with AI Studio</h2>
+A simple and lightweight VPN over socks5 proxy for Android. It is based on a high-performance and low-overhead [tun2socks](https://github.com/heiher/hev-socks5-tunnel).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+[<img src="https://github.com/heiher/sockstun/blob/main/.github/badges/get-it-on.png"
+    alt="Get it on GitHub"
+    height="80">](https://github.com/heiher/sockstun/releases)
+[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
+    alt="Get it on F-Droid"
+    height="80">](https://f-droid.org/packages/com.sivpn.cepat)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Features
 
-</div>
+* Redirect TCP connections.
+* Redirect UDP packets. (Fullcone NAT, UDP-in-UDP and UDP-in-TCP [^1])
+* Simple username/password authentication.
+* Specifying DNS addresses.
+* IPv4/IPv6 dual stack.
+* Global/per-App modes.
+
+## How to Build
+
+Fork this project and create a new release, or build manually:
+
+```bash
+git clone --recursive https://github.com/heiher/sockstun
+cd sockstun
+gradle assembleDebug
+```
+
+## Socks5 Server
+
+### UDP relay over TCP
+
+```bash
+git clone --recursive https://github.com/heiher/hev-socks5-server
+cd hev-socks5-server
+make
+
+hev-socks5-server conf.yml
+```
+
+```yaml
+main:
+  workers: 4
+  port: 1080
+  listen-address: '::'
+
+misc:
+  limit-nofile: 65535
+```
+
+### UDP relay over UDP
+
+Any socks5 server that implements the CONNECT and UDP-ASSOCIATE methods of RFC1928.
+
+## Dependencies
+
+* HevSocks5Tunnel - https://github.com/heiher/hev-socks5-tunnel
+
+## Contributors
+
+* **claude** - https://github.com/claude
+* **hev** - https://hev.cc
+* **linsui** - https://github.com/linsui
+* **nikita nikitenko** - https://github.com/quadronick
+* **xapitonov** - https://github.com/xapitonov
+* **ziqi mo** - https://github.com/mosentest
+
+## License
+
+MIT
+
+[^1]: See [protocol specification](https://github.com/heiher/hev-socks5-core/tree/main?tab=readme-ov-file#udp-in-tcp). The [hev-socks5-server](https://github.com/heiher/hev-socks5-server) supports UDP relay over TCP.
